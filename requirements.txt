@@ -1,0 +1,36 @@
+# AI eBay Listing Generator - Production Dependencies
+# Python 3.12+
+# Install with: pip install -r requirements.txt
+
+# Core AI & Vision
+# NOTE: We now prioritize FREE alternatives to paid OpenAI.
+# Google Gemini (recommended free tier with vision) or local Ollama.
+
+# Google Gemini API (FREE tier - best free multimodal replacement)
+google-generativeai>=0.8.0
+
+# Local LLM / Vision (completely free + private via Ollama)
+ollama>=0.3.0
+
+# Keep OpenAI as OPTIONAL paid fallback
+openai>=1.35.0
+
+# OCR (free & excellent)
+paddleocr>=2.7.0
+opencv-python>=4.9.0.80
+Pillow>=10.3.0
+
+# Data & Export
+pandas>=2.2.2
+
+# Configuration & Environment
+python-dotenv>=1.0.1
+
+# GUI
+customtkinter>=5.2.2
+
+# Optional performance
+numpy>=1.26.4
+
+# Dev (optional)
+# pytest>=8.2.0

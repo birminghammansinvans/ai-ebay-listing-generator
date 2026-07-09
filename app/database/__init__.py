@@ -1,0 +1,4 @@
+"""Database layer (SQLite) - placeholder module."""
+from .db import Database
+
+__all__ = ["Database"]
